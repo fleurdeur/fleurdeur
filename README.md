@@ -73,8 +73,6 @@
 
 <div align="center">
 
-<a href="https://github.com/fleurdeur/Schnitt"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=fleurdeur&repo=Schnitt&theme=transparent&bg_color=1a0510&title_color=ff6fa3&text_color=f8d4e0&icon_color=ff4d8d&border_color=6b0a2e" alt="Schnitt"/></a>
-<a href="https://github.com/fleurdeur/Vanta"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=fleurdeur&repo=Vanta&theme=transparent&bg_color=1a0510&title_color=ff6fa3&text_color=f8d4e0&icon_color=ff4d8d&border_color=6b0a2e" alt="Vanta"/></a>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -84,8 +82,8 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=fleurdeur&show_icons=true&bg_color=1a0510&title_color=ff6fa3&text_color=f8d4e0&icon_color=ff4d8d&border_color=6b0a2e&ring_color=ff4d8d&include_all_commits=true&count_private=true" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fleurdeur&layout=compact&bg_color=1a0510&title_color=ff6fa3&text_color=f8d4e0&border_color=6b0a2e&langs_count=8" alt="top languages"/>
+<img height="190" src="https://raw.githubusercontent.com/fleurdeur/fleurdeur/output/stats.svg" alt="stats"/>
+<img height="190" src="https://raw.githubusercontent.com/fleurdeur/fleurdeur/output/langs.svg" alt="top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=fleurdeur&background=1A0510&ring=FF4D8D&fire=FF6FA3&currStreakLabel=FFB3CB&sideLabels=F8D4E0&currStreakNum=FF6FA3&sideNums=FF6FA3&dates=C98AA3&stroke=6B0A2E&border=6B0A2E" alt="streak"/>
 
@@ -99,7 +97,6 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fleurdeur&bg_color=1a0510&color=ff6fa3&line=e0124f&point=ffffff&area=true&area_color=e0124f&hide_border=true&custom_title=Contribution%20Garden" alt="activity graph" width="100%"/>
 
 <br/>
 
